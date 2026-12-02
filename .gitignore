@@ -1,0 +1,47 @@
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+.vscode/
+Thumbs.db
+.DS_Store
+project_structure.txt
+
+# Backups and old SQL scripts
+data/processed_backup/
+sql/categorised_review/
+*.bak
+*.tmp
+
+# Sensitive files
+.env.*
+*.pem
+
+# SQL Server database files
+*.mdf
+*.ldf
+
+# Windows system files
+Desktop.ini
+
+
+# Development SQL files
+sql/Part_1_Earlier_Queries/
+sql/Part_2_Later_Queries/
+sql/all_queries_for_review.sql
+sql/sql_classification.csv
+sql/sql_inventory.csv
+
+# Superseded Python files
+python/01_data_profiling.ipynb
+python/organise_sql_files.py
+
+# Superseded lookup file
+data/processed/sic2_lookup_clean.csv
+data/raw/*.xlsx
+data/processed/*.csv
+power-bi/*.pbix
+
+/images/
